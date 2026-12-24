@@ -1,0 +1,358 @@
+{
+  "client": "Fernhollow Packaging Ltd. (fictional)",
+  "disclaimer": "Illustrative emission factors - not official, not assured. Synthetic data for a fictional client.",
+  "factor_library_version": "v1.0",
+  "records_valid": {
+    "fuel": 177,
+    "electricity": 72,
+    "travel": 332,
+    "freight": 520,
+    "spend": 216,
+    "production": 72
+  },
+  "records_rejected": 12,
+  "validation_errors": [
+    {
+      "file": "fuel.csv",
+      "row": 178,
+      "record_id": "FU-90001",
+      "field": "quantity",
+      "error": "must be >= 0, got -250.0"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 179,
+      "record_id": "FU-90002",
+      "field": "site_id",
+      "error": "missing site_id"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 180,
+      "record_id": "FU-90003",
+      "field": "unit",
+      "error": "unknown unit 'barrels'"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 181,
+      "record_id": "FU-90004",
+      "field": "date",
+      "error": "unparseable date '2025-02-30'"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 182,
+      "record_id": "FU-90005",
+      "field": "fuel_type",
+      "error": "unknown fuel_type 'coal_tar'"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 183,
+      "record_id": "FU-90006",
+      "field": "unit",
+      "error": "ambiguous gallon: specify 'US gal' or 'imp gal'"
+    },
+    {
+      "file": "fuel.csv",
+      "row": 184,
+      "record_id": "FU-00003",
+      "field": "record_id",
+      "error": "duplicate record_id 'FU-00003'"
+    },
+    {
+      "file": "electricity.csv",
+      "row": 74,
+      "record_id": "EL-90001",
+      "field": "site_id",
+      "error": "unknown site 'S09'"
+    },
+    {
+      "file": "electricity.csv",
+      "row": 75,
+      "record_id": "EL-90002",
+      "field": "quantity",
+      "error": "not a number: 'n/a'"
+    },
+    {
+      "file": "travel.csv",
+      "row": 334,
+      "record_id": "TR-90001",
+      "field": "mode",
+      "error": "unknown mode 'teleport'"
+    },
+    {
+      "file": "travel.csv",
+      "row": 335,
+      "record_id": "TR-90002",
+      "field": "unit",
+      "error": "unit 'kWh' is energy, expected distance"
+    },
+    {
+      "file": "spend.csv",
+      "row": 218,
+      "record_id": "SP-90001",
+      "field": "currency",
+      "error": "no FX rate for JPY in 2025"
+    }
+  ],
+  "totals_tco2e": {
+    "2024 location": {
+      "Scope 1": 2740.7006,
+      "Scope 2": 3084.7608,
+      "Scope 3": 16046.7553,
+      "Total": 21872.2166
+    },
+    "2025 location": {
+      "Scope 1": 2719.5018,
+      "Scope 2": 2980.7749,
+      "Scope 3": 16851.0761,
+      "Total": 22551.3529
+    },
+    "2024 market": {
+      "Scope 1": 2740.7006,
+      "Scope 2": 3839.6992,
+      "Scope 3": 16046.7553,
+      "Total": 22627.1551
+    },
+    "2025 market": {
+      "Scope 1": 2719.5018,
+      "Scope 2": 2582.6936,
+      "Scope 3": 16851.0761,
+      "Total": 22153.2716
+    }
+  },
+  "yoy_market": [
+    {
+      "scope": "Scope 1",
+      "2024": 2740.7006,
+      "2025": 2719.5018,
+      "change_t": -21.1988,
+      "change_pct": -0.7735
+    },
+    {
+      "scope": "Scope 2",
+      "2024": 3839.6992,
+      "2025": 2582.6936,
+      "change_t": -1257.0056,
+      "change_pct": -32.7371
+    },
+    {
+      "scope": "Scope 3",
+      "2024": 16046.7553,
+      "2025": 16851.0761,
+      "change_t": 804.3209,
+      "change_pct": 5.0124
+    },
+    {
+      "scope": "Total",
+      "2024": 22627.1551,
+      "2025": 22153.2716,
+      "change_t": -473.8835,
+      "change_pct": -2.0943
+    }
+  ],
+  "intensity": {
+    "location": [
+      {
+        "year": 2024,
+        "tco2e": 21872.2166,
+        "revenue_gbp": 36801614.45,
+        "units_produced": 52589927.0,
+        "tco2e_per_gbp_m_revenue": 594.3276,
+        "kgco2e_per_1000_units": 415.9013
+      },
+      {
+        "year": 2025,
+        "tco2e": 22551.3529,
+        "revenue_gbp": 37846582.76,
+        "units_produced": 54771838.0,
+        "tco2e_per_gbp_m_revenue": 595.8623,
+        "kgco2e_per_1000_units": 411.7326
+      }
+    ],
+    "market": [
+      {
+        "year": 2024,
+        "tco2e": 22627.1551,
+        "revenue_gbp": 36801614.45,
+        "units_produced": 52589927.0,
+        "tco2e_per_gbp_m_revenue": 614.8414,
+        "kgco2e_per_1000_units": 430.2564
+      },
+      {
+        "year": 2025,
+        "tco2e": 22153.2716,
+        "revenue_gbp": 37846582.76,
+        "units_produced": 54771838.0,
+        "tco2e_per_gbp_m_revenue": 585.344,
+        "kgco2e_per_1000_units": 404.4646
+      }
+    ]
+  },
+  "data_quality": {
+    "2024": {
+      "overall": 83.16,
+      "by_category": {
+        "Scope 1 - Mobile combustion": 90.0,
+        "Scope 1 - Stationary combustion": 99.13,
+        "Scope 2 - Purchased electricity": 97.97,
+        "Scope 3 Cat 1 - Purchased goods & services": 76.92,
+        "Scope 3 Cat 4 - Upstream transportation": 87.57,
+        "Scope 3 Cat 6 - Business travel": 90.0
+      },
+      "spend_based_share_pct": 20.22,
+      "n_lines": 651
+    },
+    "2025": {
+      "overall": 82.08,
+      "by_category": {
+        "Scope 1 - Mobile combustion": 90.0,
+        "Scope 1 - Stationary combustion": 99.1,
+        "Scope 2 - Purchased electricity": 96.92,
+        "Scope 3 Cat 1 - Purchased goods & services": 77.08,
+        "Scope 3 Cat 4 - Upstream transportation": 87.6,
+        "Scope 3 Cat 6 - Business travel": 90.0
+      },
+      "spend_based_share_pct": 21.44,
+      "n_lines": 666
+    }
+  },
+  "hotspots": [
+    {
+      "site_id": "S01",
+      "category_label": "Scope 3 Cat 1 - Purchased goods & services",
+      "activity": "paper_pulp",
+      "tco2e": 11760.0245,
+      "share_pct": 53.0848,
+      "cum_share_pct": 53.0848,
+      "in_hotspot": true
+    },
+    {
+      "site_id": "S03",
+      "category_label": "Scope 3 Cat 1 - Purchased goods & services",
+      "activity": "plastics",
+      "tco2e": 2169.3805,
+      "share_pct": 9.7926,
+      "cum_share_pct": 62.8774,
+      "in_hotspot": true
+    },
+    {
+      "site_id": "S01",
+      "category_label": "Scope 1 - Stationary combustion",
+      "activity": "natural_gas",
+      "tco2e": 1985.8801,
+      "share_pct": 8.9643,
+      "cum_share_pct": 71.8417,
+      "in_hotspot": true
+    },
+    {
+      "site_id": "S03",
+      "category_label": "Scope 2 - Purchased electricity",
+      "activity": "residual_mix",
+      "tco2e": 1787.472,
+      "share_pct": 8.0687,
+      "cum_share_pct": 79.9104,
+      "in_hotspot": true
+    },
+    {
+      "site_id": "S02",
+      "category_label": "Scope 3 Cat 1 - Purchased goods & services",
+      "activity": "paper_pulp",
+      "tco2e": 1689.6368,
+      "share_pct": 7.627,
+      "cum_share_pct": 87.5374,
+      "in_hotspot": true
+    }
+  ],
+  "macc": [
+    {
+      "lever": "LED lighting & compressed-air fixes (-8% electricity)",
+      "kind": "efficiency",
+      "abatement_tco2e": 206.6155,
+      "annual_cost_gbp": -173307.0376,
+      "cost_per_tco2e": -838.7901,
+      "cum_abatement_tco2e": 206.6155
+    },
+    {
+      "lever": "Road-to-rail modal shift (30% of road t.km)",
+      "kind": "modal_shift",
+      "abatement_tco2e": 17.0034,
+      "annual_cost_gbp": -860.9323,
+      "cost_per_tco2e": -50.6329,
+      "cum_abatement_tco2e": 223.6189
+    },
+    {
+      "lever": "Renewable electricity PPA/tariff (100% of remaining grid)",
+      "kind": "renewable_electricity",
+      "abatement_tco2e": 2582.6936,
+      "annual_cost_gbp": 47462.792,
+      "cost_per_tco2e": 18.3772,
+      "cum_abatement_tco2e": 2806.3125
+    },
+    {
+      "lever": "Supplier engagement on purchased goods (-5% Cat 1)",
+      "kind": "supplier_engagement",
+      "abatement_tco2e": 836.844,
+      "annual_cost_gbp": 60000.0,
+      "cost_per_tco2e": 71.6979,
+      "cum_abatement_tco2e": 3643.1566
+    },
+    {
+      "lever": "Heat pumps for low-temperature heat (25% of gas)",
+      "kind": "heat_pump",
+      "abatement_tco2e": 203.2263,
+      "annual_cost_gbp": 288339.3201,
+      "cost_per_tco2e": 1418.8089,
+      "cum_abatement_tco2e": 3846.3829
+    },
+    {
+      "lever": "Forklift & van electrification (60% of fleet fuel)",
+      "kind": "fleet_electrification",
+      "abatement_tco2e": 50.5538,
+      "annual_cost_gbp": 77944.996,
+      "cost_per_tco2e": 1541.823,
+      "cum_abatement_tco2e": 3896.9367
+    }
+  ],
+  "combined_scenario": {
+    "baseline_tco2e": 22153.2716,
+    "scenario_tco2e": 18462.9504,
+    "reduction_tco2e": 3690.3212,
+    "reduction_pct": 16.6581,
+    "annual_cost_gbp": 295782.1147,
+    "steps": [
+      {
+        "lever": "LED lighting & compressed-air fixes (-8% electricity)",
+        "abatement_tco2e": 206.6155,
+        "annual_cost_gbp": -173307.0376
+      },
+      {
+        "lever": "Road-to-rail modal shift (30% of road t.km)",
+        "abatement_tco2e": 17.0034,
+        "annual_cost_gbp": -860.9323
+      },
+      {
+        "lever": "Renewable electricity PPA/tariff (100% of remaining grid)",
+        "abatement_tco2e": 2376.0781,
+        "annual_cost_gbp": 43665.7686
+      },
+      {
+        "lever": "Supplier engagement on purchased goods (-5% Cat 1)",
+        "abatement_tco2e": 836.844,
+        "annual_cost_gbp": 60000.0
+      },
+      {
+        "lever": "Heat pumps for low-temperature heat (25% of gas)",
+        "abatement_tco2e": 203.2263,
+        "annual_cost_gbp": 288339.3201
+      },
+      {
+        "lever": "Forklift & van electrification (60% of fleet fuel)",
+        "abatement_tco2e": 50.5538,
+        "annual_cost_gbp": 77944.996
+      }
+    ]
+  }
+}

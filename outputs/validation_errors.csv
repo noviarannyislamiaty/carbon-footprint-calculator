@@ -1,0 +1,13 @@
+file,row,record_id,field,error
+fuel.csv,178,FU-90001,quantity,"must be >= 0, got -250.0"
+fuel.csv,179,FU-90002,site_id,missing site_id
+fuel.csv,180,FU-90003,unit,unknown unit 'barrels'
+fuel.csv,181,FU-90004,date,unparseable date '2025-02-30'
+fuel.csv,182,FU-90005,fuel_type,unknown fuel_type 'coal_tar'
+fuel.csv,183,FU-90006,unit,ambiguous gallon: specify 'US gal' or 'imp gal'
+fuel.csv,184,FU-00003,record_id,duplicate record_id 'FU-00003'
+electricity.csv,74,EL-90001,site_id,unknown site 'S09'
+electricity.csv,75,EL-90002,quantity,not a number: 'n/a'
+travel.csv,334,TR-90001,mode,unknown mode 'teleport'
+travel.csv,335,TR-90002,unit,"unit 'kWh' is energy, expected distance"
+spend.csv,218,SP-90001,currency,no FX rate for JPY in 2025

@@ -1,0 +1,7 @@
+currency,year,rate_to_gbp,notes
+GBP,2024,1.0,base currency
+GBP,2025,1.0,base currency
+EUR,2024,0.85,"Illustrative annual average, replace with your finance team's rates"
+EUR,2025,0.84,Illustrative annual average
+USD,2024,0.78,Illustrative annual average
+USD,2025,0.76,Illustrative annual average

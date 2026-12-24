@@ -1,0 +1,185 @@
+record_id,site_id,date,fuel_type,use,quantity,unit,source
+FU-00001,S01,2024-01-28,natural_gas,stationary,1233512.0,kWh,meter
+FU-00002,S01,2024-01-20,diesel,mobile,3792.0,L,invoice
+FU-00003,S02,2024-01-28,natural_gas,stationary,212023.0,kWh,meter
+FU-00004,S02,2024-01-18,diesel,mobile,1354.0,litres,invoice
+FU-00005,S02,2024-01-18,petrol,mobile,149.6,imp gal,invoice
+FU-00006,S03,2024-01-27,natural_gas,stationary,3627.0,therms,invoice
+FU-00007,S03,2024-01-22,lpg,stationary,1199.0,L,invoice
+FU-00008,S01,2024-02-28,natural_gas,stationary,1149940.0,kWh,meter
+FU-00009,S01,2024-02-20,diesel,mobile,3725.0,L,invoice
+FU-00010,S02,2024-02-28,natural_gas,stationary,193294.0,kWh,meter
+FU-00011,S02,2024-02-18,diesel,mobile,1390.0,litres,invoice
+FU-00012,S02,2024-02-18,petrol,mobile,151.9,imp gal,invoice
+FU-00013,S03,2024-02-27,natural_gas,stationary,3706.0,therms,invoice
+FU-00014,S03,2024-02-22,lpg,stationary,1320.0,L,invoice
+FU-00015,S01,2024-03-28,natural_gas,stationary,1044907.0,kWh,meter
+FU-00016,S01,2024-03-15,diesel,stationary,789.0,Litres,invoice
+FU-00017,S01,2024-03-20,diesel,mobile,4046.0,L,invoice
+FU-00018,S02,2024-03-28,natural_gas,stationary,180405.0,kWh,meter
+FU-00019,S02,2024-03-18,diesel,mobile,1576.0,litres,invoice
+FU-00020,S02,2024-03-18,petrol,mobile,161.2,imp gal,invoice
+FU-00021,S03,2024-03-27,natural_gas,stationary,3216.0,therms,invoice
+FU-00022,S03,2024-03-22,lpg,stationary,1200.0,L,invoice
+FU-00023,S01,2024-04-28,natural_gas,stationary,924935.0,kWh,meter
+FU-00024,S01,2024-04-20,diesel,mobile,4466.0,L,invoice
+FU-00025,S02,2024-04-28,natural_gas,stationary,134974.0,kWh,meter
+FU-00026,S02,2024-04-18,diesel,mobile,1620.0,litres,invoice
+FU-00027,S02,2024-04-18,petrol,mobile,156.3,imp gal,invoice
+FU-00028,S03,2024-04-27,natural_gas,stationary,2908.0,therms,invoice
+FU-00029,S03,2024-04-22,lpg,stationary,1104.0,L,estimate
+FU-00030,S01,2024-05-28,natural_gas,stationary,731873.0,kWh,meter
+FU-00031,S01,2024-05-20,diesel,mobile,4091.0,L,invoice
+FU-00032,S02,2024-05-28,natural_gas,stationary,129539.0,kWh,meter
+FU-00033,S02,2024-05-18,diesel,mobile,1363.0,litres,invoice
+FU-00034,S02,2024-05-18,petrol,mobile,157.3,imp gal,invoice
+FU-00035,S03,2024-05-27,natural_gas,stationary,2084.0,therms,invoice
+FU-00036,S03,2024-05-22,lpg,stationary,1282.0,L,invoice
+FU-00037,S01,2024-06-28,natural_gas,stationary,641199.0,kWh,meter
+FU-00038,S01,2024-06-15,diesel,stationary,768.0,Litres,invoice
+FU-00039,S01,2024-06-20,diesel,mobile,3743.0,L,invoice
+FU-00040,S02,2024-06-28,natural_gas,stationary,105797.0,kWh,meter
+FU-00041,S02,2024-06-18,diesel,mobile,1454.0,litres,invoice
+FU-00042,S02,2024-06-18,petrol,mobile,171.6,imp gal,invoice
+FU-00043,S03,2024-06-27,natural_gas,stationary,1905.0,therms,invoice
+FU-00044,S03,2024-06-22,lpg,stationary,1216.0,L,invoice
+FU-00045,S01,2024-07-28,natural_gas,stationary,582187.0,kWh,meter
+FU-00046,S01,2024-07-20,diesel,mobile,4226.0,L,invoice
+FU-00047,S02,2024-07-28,natural_gas,stationary,90204.0,kWh,meter
+FU-00048,S02,2024-07-18,diesel,mobile,1431.0,litres,invoice
+FU-00049,S02,2024-07-18,petrol,mobile,171.7,imp gal,invoice
+FU-00050,S03,2024-07-27,natural_gas,stationary,1842.0,therms,invoice
+FU-00051,S03,2024-07-22,lpg,stationary,1132.0,L,invoice
+FU-00052,S01,2024-08-28,natural_gas,stationary,726891.0,kWh,meter
+FU-00053,S01,2024-08-20,diesel,mobile,4170.0,L,invoice
+FU-00054,S02,2024-08-28,natural_gas,stationary,109598.0,kWh,meter
+FU-00055,S02,2024-08-18,diesel,mobile,1473.0,litres,invoice
+FU-00056,S02,2024-08-18,petrol,mobile,156.1,imp gal,invoice
+FU-00057,S03,2024-08-27,natural_gas,stationary,1905.0,therms,invoice
+FU-00058,S03,2024-08-22,lpg,stationary,1217.0,L,estimate
+FU-00059,S01,2024-09-28,natural_gas,stationary,741178.0,kWh,meter
+FU-00060,S01,2024-09-15,diesel,stationary,745.0,Litres,invoice
+FU-00061,S01,2024-09-20,diesel,mobile,3949.0,L,invoice
+FU-00062,S02,2024-09-28,natural_gas,stationary,129469.0,kWh,meter
+FU-00063,S02,2024-09-18,diesel,mobile,1503.0,litres,invoice
+FU-00064,S02,2024-09-18,petrol,mobile,157.7,imp gal,invoice
+FU-00065,S03,2024-09-27,natural_gas,stationary,2277.0,therms,invoice
+FU-00066,S03,2024-09-22,lpg,stationary,1237.0,L,invoice
+FU-00067,S01,2024-10-28,natural_gas,stationary,955183.0,kWh,meter
+FU-00068,S01,2024-10-20,diesel,mobile,4316.0,L,invoice
+FU-00069,S02,2024-10-28,natural_gas,stationary,157302.0,kWh,meter
+FU-00070,S02,2024-10-18,diesel,mobile,1593.0,litres,invoice
+FU-00071,S02,2024-10-18,petrol,mobile,169.0,imp gal,invoice
+FU-00072,S03,2024-10-27,natural_gas,stationary,2811.0,therms,invoice
+FU-00073,S03,2024-10-22,lpg,stationary,1231.0,L,invoice
+FU-00074,S01,2024-11-28,natural_gas,stationary,1074791.0,kWh,meter
+FU-00075,S01,2024-11-20,diesel,mobile,3841.0,L,invoice
+FU-00076,S02,2024-11-28,natural_gas,stationary,181278.0,kWh,meter
+FU-00077,S02,2024-11-18,diesel,mobile,1546.0,litres,invoice
+FU-00078,S02,2024-11-18,petrol,mobile,172.4,imp gal,invoice
+FU-00079,S03,2024-11-27,natural_gas,stationary,3047.0,therms,invoice
+FU-00080,S03,2024-11-22,lpg,stationary,1301.0,L,invoice
+FU-00081,S01,2024-12-28,natural_gas,stationary,1205770.0,kWh,meter
+FU-00082,S01,2024-12-15,diesel,stationary,748.0,Litres,invoice
+FU-00083,S01,2024-12-20,diesel,mobile,4071.0,L,invoice
+FU-00084,S02,2024-12-28,natural_gas,stationary,200022.0,kWh,meter
+FU-00085,S02,2024-12-18,diesel,mobile,1472.0,litres,invoice
+FU-00086,S02,2024-12-18,petrol,mobile,155.9,imp gal,invoice
+FU-00087,S03,2024-12-27,natural_gas,stationary,3512.0,therms,invoice
+FU-00088,S03,2024-12-22,lpg,stationary,1177.0,L,estimate
+FU-00089,S01,2025-01-28,natural_gas,stationary,1245912.0,kWh,meter
+FU-00090,S01,2025-01-20,diesel,mobile,4322.0,L,invoice
+FU-00091,S02,2025-01-28,natural_gas,stationary,213251.0,kWh,meter
+FU-00092,S02,2025-01-18,diesel,mobile,1453.0,litres,invoice
+FU-00093,S02,2025-01-18,petrol,mobile,162.6,imp gal,invoice
+FU-00094,S03,2025-01-27,natural_gas,stationary,3603.0,therms,invoice
+FU-00095,S03,2025-01-22,lpg,stationary,1247.0,L,invoice
+FU-00096,S01,2025-02-28,natural_gas,stationary,1205306.0,kWh,meter
+FU-00097,S01,2025-02-20,diesel,mobile,4384.0,L,invoice
+FU-00098,S02,2025-02-28,natural_gas,stationary,188996.0,kWh,meter
+FU-00099,S02,2025-02-18,diesel,mobile,1571.0,litres,invoice
+FU-00100,S02,2025-02-18,petrol,mobile,159.9,imp gal,invoice
+FU-00101,S03,2025-02-27,natural_gas,stationary,3783.0,therms,invoice
+FU-00102,S03,2025-02-22,lpg,stationary,1138.0,L,invoice
+FU-00103,S01,2025-03-28,natural_gas,stationary,1011827.0,kWh,meter
+FU-00104,S01,2025-03-15,diesel,stationary,803.0,Litres,invoice
+FU-00105,S01,2025-03-20,diesel,mobile,3915.0,L,invoice
+FU-00106,S02,2025-03-28,natural_gas,stationary,172200.0,kWh,meter
+FU-00107,S02,2025-03-18,diesel,mobile,1478.0,litres,invoice
+FU-00108,S02,2025-03-18,petrol,mobile,151.6,imp gal,invoice
+FU-00109,S03,2025-03-27,natural_gas,stationary,3039.0,therms,invoice
+FU-00110,S03,2025-03-22,lpg,stationary,1301.0,L,invoice
+FU-00111,S01,2025-04-28,natural_gas,stationary,872491.0,kWh,meter
+FU-00112,S01,2025-04-20,diesel,mobile,4266.0,L,invoice
+FU-00113,S02,2025-04-28,natural_gas,stationary,129249.0,kWh,meter
+FU-00114,S02,2025-04-18,diesel,mobile,1653.0,litres,invoice
+FU-00115,S02,2025-04-18,petrol,mobile,135.6,imp gal,invoice
+FU-00116,S03,2025-04-27,natural_gas,stationary,2895.0,therms,invoice
+FU-00117,S03,2025-04-22,lpg,stationary,1228.0,L,estimate
+FU-00118,S01,2025-05-28,natural_gas,stationary,760067.0,kWh,meter
+FU-00119,S01,2025-05-20,diesel,mobile,4352.0,L,invoice
+FU-00120,S02,2025-05-28,natural_gas,stationary,136801.0,kWh,meter
+FU-00121,S02,2025-05-18,diesel,mobile,1500.0,litres,invoice
+FU-00122,S02,2025-05-18,petrol,mobile,149.0,imp gal,invoice
+FU-00123,S03,2025-05-27,natural_gas,stationary,2347.0,therms,invoice
+FU-00124,S03,2025-05-22,lpg,stationary,1279.0,L,invoice
+FU-00125,S01,2025-06-28,natural_gas,stationary,622213.0,kWh,meter
+FU-00126,S01,2025-06-15,diesel,stationary,908.0,Litres,invoice
+FU-00127,S01,2025-06-20,diesel,mobile,4242.0,L,invoice
+FU-00128,S02,2025-06-28,natural_gas,stationary,101793.0,kWh,meter
+FU-00129,S02,2025-06-18,diesel,mobile,1486.0,litres,invoice
+FU-00130,S02,2025-06-18,petrol,mobile,167.5,imp gal,invoice
+FU-00131,S03,2025-06-27,natural_gas,stationary,1931.0,therms,invoice
+FU-00132,S03,2025-06-22,lpg,stationary,1244.0,L,invoice
+FU-00133,S01,2025-07-28,natural_gas,stationary,616952.0,kWh,meter
+FU-00134,S01,2025-07-20,diesel,mobile,4186.0,L,invoice
+FU-00135,S02,2025-07-28,natural_gas,stationary,92072.0,kWh,meter
+FU-00136,S02,2025-07-18,diesel,mobile,1707.0,litres,invoice
+FU-00137,S02,2025-07-18,petrol,mobile,155.6,imp gal,invoice
+FU-00138,S03,2025-07-27,natural_gas,stationary,1900.0,therms,invoice
+FU-00139,S03,2025-07-22,lpg,stationary,1249.0,L,invoice
+FU-00140,S01,2025-08-28,natural_gas,stationary,612341.0,kWh,meter
+FU-00141,S01,2025-08-20,diesel,mobile,4282.0,L,invoice
+FU-00142,S02,2025-08-28,natural_gas,stationary,110622.0,kWh,meter
+FU-00143,S02,2025-08-18,diesel,mobile,1582.0,litres,invoice
+FU-00144,S02,2025-08-18,petrol,mobile,154.4,imp gal,invoice
+FU-00145,S03,2025-08-27,natural_gas,stationary,1761.0,therms,invoice
+FU-00146,S03,2025-08-22,lpg,stationary,1266.0,L,estimate
+FU-00147,S01,2025-09-28,natural_gas,stationary,819932.0,kWh,meter
+FU-00148,S01,2025-09-15,diesel,stationary,827.0,Litres,invoice
+FU-00149,S01,2025-09-20,diesel,mobile,4145.0,L,invoice
+FU-00150,S02,2025-09-28,natural_gas,stationary,131595.0,kWh,meter
+FU-00151,S02,2025-09-18,diesel,mobile,1518.0,litres,invoice
+FU-00152,S02,2025-09-18,petrol,mobile,169.2,imp gal,invoice
+FU-00153,S03,2025-09-27,natural_gas,stationary,2300.0,therms,invoice
+FU-00154,S03,2025-09-22,lpg,stationary,1257.0,L,invoice
+FU-00155,S01,2025-10-28,natural_gas,stationary,921140.0,kWh,meter
+FU-00156,S01,2025-10-20,diesel,mobile,4658.0,L,invoice
+FU-00157,S02,2025-10-28,natural_gas,stationary,136961.0,kWh,meter
+FU-00158,S02,2025-10-18,diesel,mobile,1660.0,litres,invoice
+FU-00159,S02,2025-10-18,petrol,mobile,153.4,imp gal,invoice
+FU-00160,S03,2025-10-27,natural_gas,stationary,2673.0,therms,invoice
+FU-00161,S03,2025-10-22,lpg,stationary,1265.0,L,invoice
+FU-00162,S01,2025-11-28,natural_gas,stationary,1031544.0,kWh,meter
+FU-00163,S01,2025-11-20,diesel,mobile,4264.0,L,invoice
+FU-00164,S02,2025-11-28,natural_gas,stationary,181222.0,kWh,meter
+FU-00165,S02,2025-11-18,diesel,mobile,1567.0,litres,invoice
+FU-00166,S02,2025-11-18,petrol,mobile,160.1,imp gal,invoice
+FU-00167,S03,2025-11-27,natural_gas,stationary,3142.0,therms,invoice
+FU-00168,S03,2025-11-22,lpg,stationary,1220.0,L,invoice
+FU-00169,S01,2025-12-28,natural_gas,stationary,1132079.0,kWh,meter
+FU-00170,S01,2025-12-15,diesel,stationary,832.0,Litres,invoice
+FU-00171,S01,2025-12-20,diesel,mobile,4043.0,L,invoice
+FU-00172,S02,2025-12-28,natural_gas,stationary,207255.0,kWh,meter
+FU-00173,S02,2025-12-18,diesel,mobile,1518.0,litres,invoice
+FU-00174,S02,2025-12-18,petrol,mobile,156.7,imp gal,invoice
+FU-00175,S03,2025-12-27,natural_gas,stationary,3793.0,therms,invoice
+FU-00176,S03,2025-12-22,lpg,stationary,1249.0,L,estimate
+FU-90001,S01,2024-05-14,diesel,mobile,-250.0,L,invoice
+FU-90002,,2024-06-02,diesel,mobile,300.0,L,invoice
+FU-90003,S02,2024-07-09,diesel,stationary,12.0,barrels,invoice
+FU-90004,S03,2025-02-30,lpg,stationary,400.0,L,invoice
+FU-90005,S01,2025-03-03,coal_tar,stationary,50.0,kg,invoice
+FU-90006,S02,2025-04-11,diesel,mobile,90.0,gal,invoice
+FU-00003,S01,2024-01-20,diesel,mobile,4000.0,L,invoice
+FU-90007,S02,2025-08-19,diesel,mobile,75.0,US gal,invoice

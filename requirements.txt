@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+openpyxl
+fastapi
+pydantic>=2
+httpx
+pytest
